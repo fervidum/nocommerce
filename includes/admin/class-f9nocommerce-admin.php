@@ -30,8 +30,8 @@ class F9nocommerce_Admin {
 	 * Include any classes we need within admin.
 	 */
 	public function includes() {
-		include_once dirname( __FILE__ ) . '/class-f9nocommerce-admin-assets.php';
-		include_once dirname( __FILE__ ) . '/class-f9nocommerce-admin-settings.php';
+		include_once __DIR__ . '/class-f9nocommerce-admin-assets.php';
+		include_once __DIR__ . '/class-f9nocommerce-admin-settings.php';
 	}
 }
 
