@@ -1,8 +1,13 @@
 {
     "require-dev": {
-        "wp-cli/wp-cli-tests": "^2.1"
+        "wp-cli/wp-cli-tests": "^4"
     },
     "scripts": {
         "tests": "composer install && vendor/bin/phpcs -p"
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
     }
 }

@@ -23,7 +23,7 @@ if ( ! defined( 'F9NOCOMMERCE_PLUGIN_FILE' ) ) {
 
 // Include the main F9nocommerce class.
 if ( ! class_exists( 'F9nocommerce', false ) ) {
-	include_once dirname( __FILE__ ) . '/includes/class-f9nocommerce.php';
+	include_once __DIR__ . '/includes/class-f9nocommerce.php';
 }
 
 /**
